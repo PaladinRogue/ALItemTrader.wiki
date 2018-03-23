@@ -1,5 +1,10 @@
 UL Page
 
-|x|y|
-|---|---|
-|14|15|
+|Term|Definition|
+|:---|:---|
+|Persona||
+|Player||
+|Admin||
+|Item||
+|Trade||
+|Entity||
